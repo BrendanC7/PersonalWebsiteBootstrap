@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Brendan Chislea</title>
+</head>
+<body class="bg-primary-subtle">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark fixed-top" data-bs-theme="dark"> <!--got this from docs, didn't know attributes also affected bootstrap, kinda cool-->
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#profile">Brendan Chislea</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav justify-content-evenly flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#profile">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projectSection">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experienceSection">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#educationSection">Education</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    
+    <main class="container pt-2">
+        <div class="row g-4 py-4 mt-3">
+            <section id="profile" class="col-md-6 text-center">
+                <img src="images/brendan.jpg" alt="Image of Brendan" class="img-fluid rounded">
+                <h1>Brendan Chislea</h1>
+                <p>
+                    (989) 326-0228<br>
+                    chibren048@gmail.com
+                </p>
+            </section>
+
+            <section id="skills" class="col-md-6 text-center">
+                <h1>Skills</h1>
+                <ul class="fs-2">
+                    <li>Working in Python, Java, Javascript, HTML, CSS, C#</li>
+                    <li>Built a computer for personal use</li>
+                    <li>Working with and researching AI (YOLO Models, Deep Reinforcement Learning, etc.)</li>
+                    <li>Experienced with 3-D printers and 3-D modelling</li>
+                    <li>Robotics and other integrated systems</li>
+                    <li>Working in individual and group settings</li>
+                </ul>
+            </section>
+        </div>
+
+        <section id="projectSection" class="my-5 p-4 rounded-3 bg-success-subtle">
+            <h1 class="text-center mb-4">Projects</h1>
+
+            <div class="row g-4">
+                <article id="project1" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/overtime.jpg" class="card-img-top" alt="Brendan and peers standing by their off-season robot, Overtime">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Freeland Fabricators</h2>
+                            <p class="card-text">As a high school student I was a member of FRC Team 5166, the Freeland Fabricators. As a Fabricator, I helped create a robot every year to accomplish the year's game, support our community, make STEM more accessible, and ensure the sustainability of our club. I spent countless hours learning STEM skills, especially Python programming and robotics systems. In my final two years, I was a team captain, lead programmer, and driver.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project2" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/seniorProject.jpg" class="card-img-top" alt="Brendan presenting his senior project to a judge">
+                        <div class="card-body">
+                            <h2 class="card-title h4">AI Robotic Arm</h2>
+                            <p class="card-text">For my senior capstone project, I researched the benefits and drawbacks of AI. I also created a small 3-D-printed robotic arm that used AI object detection to interact with its surroundings. It used an Arduino and a Python script for its core functions.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project3" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/attlas.jpg" class="card-img-top" alt="Brendan and peers presenting the A.T.T.L.A.S.-C. project">
+                        <div class="card-body">
+                            <h2 class="card-title h4">A.T.T.L.A.S.-C.</h2>
+                            <p class="card-text">For my Advanced Engineering capstone project, I worked with two peers to create a search-and-rescue unmanned aerial vehicle (UAV) prototype. The goal was an easy-to-deploy, low-cost UAV that used a camera and object-detection software to find lost individuals.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="project4" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/unity.png" class="card-img-top" alt="A game being developed in Unity">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Unity Game</h2>
+                            <p class="card-text">I’m developing a game in Unity, which has involved 3-D modelling, image editing, music creation, and programming in C#. The game is still in progress, and I’ve worked on it periodically over the past few years.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="experienceSection" class="my-5 p-4 rounded-3 bg-info-subtle">
+            <h1 class="text-center mb-4">Experience</h1>
+
+            <div class="row g-4">
+                <article id="experience1" class="col-md-6 col-lg-4">
+                    <div class="card h-100 bg-success-subtle border-2 border-dark-subtle">
+                        <img src="images/mentoring.jpg" class="card-img-top" alt="Brendan working with students">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Robotics Mentoring</h2>
+                            <p class="card-text">As part of my robotics involvement, I gained volunteer experience mentoring younger students in the program. This gave me the opportunity to pass along my skills to the next generation of fabricators while gaining experience teaching and mentoring.</p>
+                            <p class="card-text"><strong>Duration:</strong> 2022–present</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="experience2" class="col-md-6 col-lg-4">
+                    <div class="card h-100 bg-success-subtle border-2 border-dark-subtle">
+                        <img src="images/foodDrive.jpg" class="card-img-top" alt="Brendan and others after a food drive">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Community Outreach</h2>
+                            <p class="card-text">Through robotics, I took part in community outreach by meeting with sponsors, showcasing STEM, hosting events, and helping with food drives. I still help with outreach at times, even though I’m no longer a student in the club.</p>
+                            <p class="card-text"><strong>Duration:</strong> 2019–present</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="experience3" class="col-md-6 col-lg-4">
+                    <div class="card h-100 bg-success-subtle border-2 border-dark-subtle">
+                        <img src="images/wiringDiagram.png" class="card-img-top" alt="Wiring diagram from Brendan's Generation Next Coding project">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Nexteer Automotive Co-op</h2>
+                            <p class="card-text">I applied for this position after winning Nexteer’s Generation Next Coding Competition. I work with a software-focused group, where I can build my skills in a professional setting while keeping my schedule flexible around classes.</p>
+                            <p class="card-text"><strong>Duration:</strong> October 2026–present</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="educationSection" class="my-5 p-4 rounded-3 bg-success-subtle">
+            <h1 class="text-center mb-4">Education</h1>
+
+            <div class="row g-4">
+                <article id="education1" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/graduation.JPG" class="card-img-top" alt="Brendan in graduation attire with his diploma">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Freeland High School</h2>
+                            <p class="card-text">I graduated in 2026 with a 4.286 GPA. I dual-enrolled at Delta College, completing Plane Trigonometry and Pre-Calculus. I also completed AP Pre-Calculus, AP Computer Science A, AP Calculus BC, AP Statistics, and other challenging courses.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="education2" class="col-md-6">
+                    <div class="card h-100 bg-info-subtle border-2 border-dark-subtle">
+                        <img src="images/svsu.jpg" class="card-img-top" alt="Brendan and friends standing in front of an SVSU sign">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Saginaw Valley State University</h2>
+                            <p class="card-text">I study computer science at Saginaw Valley State University. I entered with junior status because of the credits I earned previously. My current courses include Web Development, Computer Programming, Visual Basic, and Discrete Math Structures.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- <article id = "education3" class = "education">
+            <img src="images/placeHolder.png" alt="Placeholder Image" class="contentImage">
+            <p>lorem ipsum dolor sit amet consectetur adipiscing elit est rerum optio occaecat duis consequat est nulla id lorem id nisi nostrud ipsum aute nulla nisi exercitation labore placeat ex ut temporibus ipsum maxime vel officia voluptate est pariatur possimus pariatur aut dolorem facere non anim sunt sint maxime eiusmod soluta</p>
+        </article>
+
+        <article id = "education4" class = "education">
+            <img src="images/placeHolder.png" alt="Placeholder Image" class="contentImage">
+            <p>lorem ipsum dolor sit amet consectetur adipiscing elit est rerum optio occaecat duis consequat est nulla id lorem id nisi nostrud ipsum aute nulla nisi exercitation labore placeat ex ut temporibus ipsum maxime vel officia voluptate est pariatur possimus pariatur aut dolorem facere non anim sunt sint maxime eiusmod soluta</p>
+
+        </article> -->
+
+        </main>
+
+        <footer id="footer" class="bg-dark text-white mt-5 py-4">
+            <div class="container-fluid px-4">
+                <div class="row g-4">
+                    <section class="col-md-5 text-center d-flex flex-column justify-content-center">
+                        <h2 class="h4">Links</h2>
+
+                        <div class="row row-cols-3 g-3">
+                            <div class="col">
+                                <a href="https://brendanc7.github.io/PersonalWebsite/"
+                                class="btn bg-info-subtle w-100 p-3 justify-content-center align-items-center" title="Portfolio">
+                                    <img src="images/github.svg" alt="" width="128" height="128">
+                                </a>
+                            </div>
+
+                            <div class="col">
+                                <a href="https://brencoding7.github.io/Custom/index.html"
+                                class="btn bg-info-subtle w-100 p-3 justify-content-center align-items-center" title="Game">
+                                    <img src="images/github.svg" alt="" width="128" height="128">
+                                </a>
+                            </div>
+
+                            <div class="col">
+                                <a href="https://www.linkedin.com/in/brendan-chislea-a549b8446"
+                                class="btn bg-info-subtle w-100 p-3 justify-content-center align-items-center" title="LinkedIn">
+                                    <img src="images/linkedIn.svg" alt="" width="128" height="128">
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="col-md-7 text-center">
+                        <h2 class="h4">Contact Me</h2>
+
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label">Name</label>
+                                    <input type="text" class="form-control text-center bg-info-subtle" id="contactName" name="Name">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label">Email</label>
+                                    <input type="email" class="form-control text-center bg-info-subtle" id="contactEmail" name="Email">
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label">Message</label>
+                                    <textarea class="form-control text-center bg-info-subtle" id="contactMessage" name="Message" rows="4"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-secondary">Submit</button>
+                                </div>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<!-- <script> //moved here from script.js to follow submission guidelines
+    const menuToggle = document.querySelector("#hamburgerMenu");
+    const navLinks = document.querySelectorAll(".navLinks"); //all goes through all instances of navLinks class
+    const menu = document.querySelector("#menu");
+
+    menuToggle.addEventListener("click", function() {
+        navLinks.forEach(function(navLink) {
+            navLink.classList.toggle("open"); //adds class open when hamburger menu is opened for each navLink
+        });
+        
+        menu.classList.toggle("open")
+        
+
+        
+        const isOpen = menu.classList.contains("open"); 
+        if (isOpen) {
+            menuToggle.textContent = "|||";
+        } else {
+            menuToggle.textContent = "☰";
+        }
+        menuToggle.setAttribute("aria-expanded", isOpen); 
+    });
+</script> -->
+</html>
